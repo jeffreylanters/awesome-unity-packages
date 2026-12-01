@@ -31,6 +31,7 @@ _Packages for implementing all sorts of animations from character to userinterfa
 - [Reanimator](https://github.com/aarthificial/reanimation) is a custom animator for Unity created to simplify the development of Astortion.
 - [Fancy Scroll View](https://github.com/setchi/FancyScrollView) is comes with a generic ScrollView component that allows you to implement highly flexible animations. It also supports infinite scrolling.
 - [Animation Sequencer](https://github.com/brunomikoski/Animation-Sequencer) provides a way to create complex animations of sequence of events by a friendly user interface.
+- [SpriteStudio Player for Unity](https://github.com/cri-middleware/SSPlayerForUnity) plays SpriteStudio animations with URP or the Built-in pipeline, imported from a .sspj project without code. [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.
 
 ## Augmented and Virtual Reality
 
