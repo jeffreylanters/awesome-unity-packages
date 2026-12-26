@@ -59,6 +59,7 @@ _Packages for managing and downloading Unity Assets and Resources._
 - [Async Image Loader](https://github.com/Looooong/UnityAsyncImageLoader) aims to offload image loading, image decoding and mipmap generation to other threads. It creates smoother gameplay and reduces lag spike on the Unity main thread when loading large images.
 - [Addressables Services](https://github.com/dre0dru/AddressablesServices) provides a set of classes to convert Unity Addressables callbacks/coroutine workflow to async/await with UniTask.
 - [GLTFast](https://github.com/atteneder/glTFast) enables loading glTF (GL Transmission Format) asset files in Unity while focussing on speed, memory efficiency and a small build footprint.
+- [SwarmPatch](https://github.com/lofnyy/swarmpatch) lets an installed desktop game update itself by downloading only the changed parts of its files, from other players where possible and otherwise from your own server.
 
 ## Camera and Cinematic
 
