@@ -82,7 +82,7 @@ _Packages for create and working with the canvas and building graphical user int
 - [Fancy Scroll View](https://github.com/setchi/FancyScrollView) is comes with a generic ScrollView component that allows you to implement highly flexible animations. It also supports infinite scrolling.
 - [Soft Masks](https://github.com/mob-sakai/SoftMaskForUGUI) provides a smooth masking component for Unity UI elements allowing you to beautifully represent the rounded edges of your UI.
 - [Notch Solution](https://github.com/5argon/NotchSolution) contains a set of components and tools to solve notched/cutout phones layout problems for Unity.
-- [UI Toolkit Design System](https://github.com/sinanata/unity-ui-document-design-system) is a drop-in design system for Unity 6 UI Toolkit providing design tokens, themed components, icons, mobile responsiveness and runtime helpers through both UIDocument and world-space PanelRenderer backends, demonstrated by a live showcase with a walkable 3D gallery.
+- [UI Toolkit Design System](https://github.com/sinanata/unity-ui-toolkit-design-system) is a drop-in design system for Unity 6 UI Toolkit providing design tokens, themed components, icons, mobile responsiveness and runtime helpers through both UIDocument and world-space PanelRenderer backends, demonstrated by a live showcase with a walkable 3D gallery.
 
 ## Code and Component Generation
 
@@ -93,3 +93,11 @@ _Packages which help with generating code and components._
 - [Generic Objects](https://github.com/SolidAlloy/GenericUnityObjects) allows to create and use generic Scriptable Objects and Mono Behaviours in Unity.
 - [Scriptable Object Variant](https://github.com/GieziJo/ScriptableObjectVariant) adds a field to any Scriptable Object tagged with the SOVariant attribute that lets you select an original Scriptable Object and override selected fields in the child object.
 - [Entity Component System](https://github.com/jeffreylanters/unity-entity-component-system) provides a better approach to game design that allows you to concentrate on the actual problems you are solving: the data and behavior that make up your game. By moving from object-oriented to data-oriented design it will be easier for you to reuse the code and easier for others to understand and work on it.
+
+## Meshes, Sprites and Thumbnails
+
+_Packages for cutting meshes and for turning models into pictures while the game runs._
+
+- [Mesh Fracture](https://github.com/sinanata/unity-mesh-fracture) breaks any mesh, skinned ones included, into watertight pieces while the level loads, with optional physics and no native code.
+- [3D-to-Sprite Baker](https://github.com/sinanata/unity-3d-to-sprite-baker) turns animated 3D characters into a sprite atlas when the game starts, so that slow phones draw a flat quad instead of a skinned mesh.
+- [Prefab Thumbnail Renderer](https://github.com/sinanata/unity-prefab-thumbnail-renderer) takes still, turning or animated pictures of prefabs at runtime, one frame at a time, with a lazy-loading tile for UI Toolkit.
